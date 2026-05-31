@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="BEM Fakultas Vokasi Universitas Airlangga — Bersama Bergerak, Vokasi Berdampak." />
+  <title>BEM Fakultas Vokasi — Universitas Airlangga</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ░░ PRELOADER ░░ -->
+  <div id="preloader">
+    <div class="pre-inner">
+      <div class="pre-top-line"></div>
+
+      <div class="pre-title">BEM Fakultas Vokasi UNAIR</div>
+      <div class="pre-kabinet">Kabinet Resonansi Progresif</div>
+      <div class="pre-year">2026 / 2027</div>
+
+      <div class="pre-bar-wrap">
+        <div class="pre-bar" id="preBar">
+          <div class="pre-fill" id="preFill"></div>
+        </div>
+        <!-- Logo runner di LUAR bar agar bisa bergerak bebas -->
+        <div class="pre-logo-runner" id="preLogoRunner">
+          <!-- Ganti dengan: <img src="img/logo-kabinet.png" alt="Logo"> -->
+          <img src="logo-kabinet1.png" alt="Logo Kabinet">
+        </div>
+        <div class="pre-percent" id="prePercent">0%</div>
+      </div>
+
+      <div class="pre-bottom-line"></div>
+    </div>
+  </div>
+
+  <!-- ░░ CURSOR ░░ -->
+  <div id="cursor"></div>
+  <div id="cursor-follower"></div>
+
+  <!-- ░░ NAVBAR ░░ -->
+  <header id="navbar">
+    <nav class="nav-container">
+      <a href="#hero" class="nav-brand">
+        <!-- Ganti dengan logo: <img src="img/logo-bem.png" class="nav-logo-img" alt="Logo BEM"> -->
+        <img src="logo-bem.png" class="nav-logo-img" alt="Logo BEM">
+        <div class="nav-brand-text">
+          <span class="nav-brand-main">BEM Fakultas Vokasi</span>
+          <span class="nav-brand-sub">Universitas Airlangga</span>
+        </div>
+      </a>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#hero" class="nav-link">Beranda</a></li>
+        <li><a href="#tentang" class="nav-link">Tentang</a></li>
+        <li><a href="#program" class="nav-link">Program</a></li>
+        <li><a href="#kabinet" class="nav-link">Kabinet</a></li>
+        <li><a href="#berita" class="nav-link">Berita</a></li>
+        <li><a href="#kontak" class="nav-link nav-link--cta">Kontak</a></li>
+      </ul>
+
+      <button class="nav-hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- ░░ HERO ░░ -->
+  <section id="hero">
+    <div class="hero-bg">
+      <div class="hero-grid-overlay"></div>
+      <div class="hero-orb hero-orb--1"></div>
+      <div class="hero-orb hero-orb--2"></div>
+      <div class="hero-orb hero-orb--3"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-eyebrow reveal-up">
+        <span class="eyebrow-line"></span>
+        <span>BEM FV UNAIR — Kabinet 2026/2027</span>
+        <span class="eyebrow-line"></span>
+      </div>
+      <h1 class="hero-title reveal-up" style="animation-delay:.15s">
+        Menggema dalam <em>Suara,</em><br>
+        <span class="hero-title--accent">Bergerak dalam <em>Karya</em></span>
+      </h1>
+      <p class="hero-desc reveal-up" style="animation-delay:.3s">
+        Badan Eksekutif Mahasiswa Fakultas Vokasi Universitas Airlangga —<br>
+        wadah aspirasi, kreativitas, dan pengabdian mahasiswa.
+      </p>
+      <div class="hero-actions reveal-up" style="animation-delay:.45s">
+        <a href="#kabinet" class="btn btn--primary">
+          <span>Struktural Kabinet</span>
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+        <a href="#program" class="btn btn--ghost">Program Kerja</a>
+      </div>
+    </div>
+
+    <div class="hero-scroll-hint">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+
+    <!-- Stats -->
+    <div class="hero-stats reveal-up" style="animation-delay:.6s">
+      <div class="hero-stat">
+        <span class="stat-n" data-target="14">0</span>
+        <span class="stat-l">Kementerian</span>
+      </div>
+      <div class="hero-stat-divider"></div>
+      <div class="hero-stat">
+        <span class="stat-n" data-target="48">0</span><span class="stat-plus">+</span>
+        <span class="stat-l">Program Kerja</span>
+      </div>
+      <div class="hero-stat-divider"></div>
+      <div class="hero-stat">
+        <span class="stat-n" data-target="3200">0</span><span class="stat-plus">+</span>
+        <span class="stat-l">Mahasiswa</span>
+      </div>
+      <div class="hero-stat-divider"></div>
+      <div class="hero-stat">
+        <span class="stat-n">2026</span>
+        <span class="stat-l">Periode Aktif</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ TENTANG ░░ -->
+  <section id="tentang" class="section">
+    <div class="container">
+      <div class="tentang-grid">
+        <div class="tentang-visual">
+          <div class="tv-frame">
+            <div class="tv-inner">
+              <div class="tv-accent-text">EST.<br>2024</div>
+            </div>
+          </div>
+          <div class="tv-badge">
+            <i class="fa-solid fa-star"></i>
+            <span>Kabinet Aktif</span>
+          </div>
+          <div class="tv-quote">"Dari mahasiswa,<br>untuk mahasiswa."</div>
+        </div>
+        <div class="tentang-body">
+          <p class="section-eyebrow">Tentang Kami</p>
+          <h2 class="section-title">Kami Ada untuk<br><em>Melayani</em> Mahasiswa</h2>
+          <p class="tentang-desc">
+            BEM Fakultas Vokasi Universitas Airlangga adalah organisasi kemahasiswaan tertinggi di tingkat fakultas yang berperan sebagai jembatan antara mahasiswa dengan pihak dekanat, serta menjadi penggerak kegiatan kemahasiswaan yang berdampak nyata.
+          </p>
+          <div class="tentang-values">
+            <div class="value-item">
+              <div class="value-icon"><i class="fa-solid fa-handshake"></i></div>
+              <div>
+                <strong>Integritas</strong>
+                <span>Bertindak jujur dan bertanggung jawab</span>
+              </div>
+            </div>
+            <div class="value-item">
+              <div class="value-icon"><i class="fa-solid fa-bolt"></i></div>
+              <div>
+                <strong>Inovasi</strong>
+                <span>Selalu mencari solusi kreatif</span>
+              </div>
+            </div>
+            <div class="value-item">
+              <div class="value-icon"><i class="fa-solid fa-users"></i></div>
+              <div>
+                <strong>Kolaborasi</strong>
+                <span>Bersama lebih kuat dan berdampak</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ PROGRAM ░░ -->
+  <section id="program" class="section section--dark">
+    <div class="container">
+      <div class="section-head">
+        <p class="section-eyebrow section-eyebrow--light">Program Unggulan</p>
+        <h2 class="section-title section-title--light">Apa yang <em>Kami Lakukan</em></h2>
+        <p class="section-subtitle">Enam pilar program kerja untuk mahasiswa Vokasi yang berdaya dan berdampak.</p>
+      </div>
+      <div class="program-grid">
+        <div class="program-card" data-index="01">
+          <div class="pc-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+          <h3>Pengembangan Akademik</h3>
+          <p>Workshop, seminar, dan pelatihan intensif untuk mendukung prestasi mahasiswa di bidang akademik dan profesi.</p>
+          <div class="pc-number">01</div>
+        </div>
+        <div class="program-card" data-index="02">
+          <div class="pc-icon"><i class="fa-solid fa-rocket"></i></div>
+          <h3>Pengabdian Masyarakat</h3>
+          <p>Bakti sosial dan pemberdayaan komunitas sebagai wujud nyata Tri Dharma Perguruan Tinggi.</p>
+          <div class="pc-number">02</div>
+        </div>
+        <div class="program-card" data-index="03">
+          <div class="pc-icon"><i class="fa-solid fa-trophy"></i></div>
+          <h3>Kompetisi & Prestasi</h3>
+          <p>Dukungan dan pembinaan mahasiswa dalam ajang kompetisi tingkat nasional maupun internasional.</p>
+          <div class="pc-number">03</div>
+        </div>
+        <div class="program-card" data-index="04">
+          <div class="pc-icon"><i class="fa-solid fa-palette"></i></div>
+          <h3>Seni & Budaya</h3>
+          <p>Pengembangan minat bakat melalui kegiatan seni, olahraga, dan budaya kampus yang kreatif.</p>
+          <div class="pc-number">04</div>
+        </div>
+        <div class="program-card" data-index="05">
+          <div class="pc-icon"><i class="fa-solid fa-network-wired"></i></div>
+          <h3>Hubungan Eksternal</h3>
+          <p>Membangun jejaring dengan institusi, perusahaan, dan organisasi kemahasiswaan luar kampus.</p>
+          <div class="pc-number">05</div>
+        </div>
+        <div class="program-card" data-index="06">
+          <div class="pc-icon"><i class="fa-solid fa-lightbulb"></i></div>
+          <h3>Kewirausahaan</h3>
+          <p>Inkubasi ide bisnis dan pelatihan entrepreneurship bagi mahasiswa Vokasi yang ingin mandiri.</p>
+          <div class="pc-number">06</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ KABINET ░░ -->
+  <section id="kabinet" class="section">
+    <div class="container">
+      <div class="section-head">
+        <p class="section-eyebrow">Kepengurusan 2026/2027</p>
+        <h2 class="section-title">Kabinet <em>BEM FV Unair</em></h2>
+        <p class="section-subtitle section-subtitle--dark">Kabinet Resonansi Progresif — 4 Bidang, klik bidang lalu pilih kementerian untuk melihat seluruh staff.</p>
+      </div>
+
+      <div class="bidang-tabs" id="bidangTabs">
+
+        <!-- ════ BIDANG I: PIMPINAN (langsung tampil kartu, tanpa sub-accordion) ════ -->
+        <div class="bidang-tab active" data-bidang="pimpinan">
+          <div class="bt-header">
+            <div class="bt-icon-wrap"><i class="fa-solid fa-crown"></i></div>
+            <div class="bt-info">
+              <span class="bt-label"></span>
+              <span class="bt-name">Presiden</span>
+              <span class="bt-count"></span>
+            </div>
+            <div class="bt-arrow"><i class="fa-solid fa-chevron-down"></i></div>
+          </div>
+          <div class="bt-body">
+            <div class="kabinet-grid">
+              <div class="k-card" data-name="Nama Presiden BEM"    data-role="Presiden BEM"         data-prodi="Program Studi · 20XX" data-bidang="inti" data-photos=""></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ════ BIDANG I: WAKIL PIMPINAN (langsung tampil kartu, tanpa sub-accordion) ════ -->
+        <div class="bidang-tab active" data-bidang="pimpinan">
+          <div class="bt-header">
+            <div class="bt-icon-wrap"><i class="fa-solid fa-crown"></i></div>
+            <div class="bt-info">
+              <span class="bt-label"></span>
+              <span class="bt-name">Wakil Presiden</span>
+              <span class="bt-count"></span>
+            </div>
+            <div class="bt-arrow"><i class="fa-solid fa-chevron-down"></i></div>
+          </div>
+          <div class="bt-body">
+            <div class="kabinet-grid">
+              <div class="k-card" data-name="Nama Wakil Presiden"  data-role="Wakil Presiden BEM"   data-prodi="Program Studi · 20XX" data-bidang="inti" data-photos=""></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ════ BIDANG BIRO: BIRO BIRO ════ -->
+        <div class="bidang-tab" data-bidang="pergerakan">
+          <div class="bt-header">
+            <div class="bt-icon-wrap"><i class="fa-solid fa-trophy"></i></div>
+            <div class="bt-info">
+              <span class="bt-label"></span>
+              <span class="bt-name">Biro</span>
+              <span class="bt-count">3 Biro</span>
+            </div>
+            <div class="bt-arrow"><i class="fa-solid fa-chevron-down"></i></div>
+          </div>
+          <div class="bt-body">
+            <div class="kemen-list">
+
+              <!-- BIRO KESKEU -->
+              <div class="kemen-item">
+                <div class="kemen-header">
+                  <div class="kemen-icon"><i class="fa-solid fa-coins"></i></div>
+                  <span class="kemen-name">Biro Keskeu</span>
+                  <span class="kemen-kepanjangan">Kesekretariatan & Keuangan</span>
+                  <div class="kemen-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+                </div>
+                <div class="kemen-body">
+                  <div class="kabinet-grid">
+                    <div class="k-card" data-name="Nama Kepala Biro"  data-role="Kepala Biro Keskeu"  data-prodi="Program Studi · 20XX" data-bidang="biro" data-photos=""></div>
+                    <div class="k-card" data-name="Nama Wakil Kabiro" data-role="Wakil Kabiro Keskeu" data-prodi="Program Studi · 20XX" data-bidang="biro" data-photos=""></div>
+                    <div class="k-card" data-name="Nama Staff"        data-role="Staff Keskeu"        data-prodi="Program Studi · 20XX" data-bidang="biro" data-photos=""></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- BIRO MEDINFO -->
+              <div class="kemen-item">
+                <div class="kemen-header">
+                  <div class="kemen-icon"><i class="fa-solid fa-bullhorn"></i></div>
+                  <span class="kemen-name">Biro Medinfo</span>
+                  <span class="kemen-kepanjangan">Media & Informasi</span>
+                  <div class="kemen-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+                </div>
+                <div class="kemen-body">
+                  <div class="kabinet-grid">
+                    <div class="k-card" data-name="Nama Kepala Biro"  data-role="Kepala Biro Medinfo"  data-prodi="Program Studi · 20XX" data-bidang="biro" data-photos=""></div>
+                    <div class="k-card" data-name="Nama Wakil Kabiro" data-role="Wakil Kabiro Medinfo" data-prodi="Program Studi · 20XX" data-bidang="biro" data-photos=""></div>
+                    <div class="k-card" data-name="Nama Staff"        data-role="Staff Medinfo"        data-prodi="Program Studi · 20XX" data-bidang="biro" data-photos=""></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- BIRO BSO & UKM -->
+              <div class="kemen-item">
+                <div class="kemen-header">
+                  <div class="kemen-icon"><i class="fa-solid fa-sitemap"></i></div>
+                  <span class="kemen-name">Biro BSO &amp; UKM</span>
+                  <span class="kemen-kepanjangan">Badan Semi Otonom & Unit Kegiatan Mahasiswa</span>
+                  <div class="kemen-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+                </div>
+                <div class="kemen-body">
+                  <div class="kabinet-grid">
+                    <div class="k-card" data-name="Nama Kepala Biro"  data-role="Kepala Biro BSO &amp; UKM"  data-prodi="Program Studi · 20XX" data-bidang="biro" data-photos=""></div>
+                    <div class="k-card" data-name="Nama Wakil Kabiro" data-role="Wakil Kabiro BSO &amp; UKM" data-prodi="Program Studi · 20XX" data-bidang="biro" data-photos=""></div>
+                    <div class="k-card" data-name="Nama Staff"        data-role="Staff BSO &amp; UKM"        data-prodi="Program Studi · 20XX" data-bidang="biro" data-photos=""></div>
+                  </div>
+                </div>
+              </div>
+
+            </div><!-- end kemen-list -->
+          </div>
+        </div>
+
+        <!-- ════ BIDANG II: KEMENKOAN KEMAHASISWAAN ════ -->
+        <div class="bidang-tab" data-bidang="kemahasiswaan">
+          <div class="bt-header">
+            <div class="bt-icon-wrap"><i class="fa-solid fa-users-gear"></i></div>
+            <div class="bt-info">
+              <span class="bt-label"></span>
+              <span class="bt-name">Kemenkoan Kemahasiswaan</span>
+              <span class="bt-count">4 Kementerian</span>
+            </div>
+            <div class="bt-arrow"><i class="fa-solid fa-chevron-down"></i></div>
+          </div>
+          <div class="bt-body">
+            <div class="kemen-list">
+
+              <!-- Menteri Kemahasiswaan -->
+              <div class="kemen-item">
+                <div class="kemen-header">
+                  <div class="kemen-icon"><i class="fa-solid fa-crown"></i></div>
+                  <span class="kemen-name">Menteri Koordinator Kemahasiswaan</span>
+                  <span class="kemen-kepanjangan"></span>
+                  <div class="kemen-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+                </div>
+                <div class="kemen-body">
+                  <div class="kabinet-grid">
+                    <div class="k-card" data-name="Nama Menteri"       data-role="Menteri Koordinator Kemahasiswaan"        data-prodi="Program Studi · 20XX" data-bidang="kemahasiswaan" data-photos=""></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- PSDM -->
+              <div class="kemen-item">
+                <div class="kemen-header">
+                  <div class="kemen-icon"><i class="fa-solid fa-user-graduate"></i></div>
+                  <span class="kemen-name">Kementerian PSDM</span>
+                  <span class="kemen-kepanjangan">Pengembangan Sumber Daya Mahasiswa</span>
+                  <div class="kemen-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+                </div>
+                <div class="kemen-body">
+                  <div class="kabinet-grid">
+                    <div class="k-card" data-name="Nama Menteri"       data-role="Menteri PSDM"        data-prodi="Program Studi · 20XX" data-bidang="kemahasiswaan" data-photos=""></div>
+                    <div class="k-card" data-name="Nama Wakil Menteri" data-role="Wakil Menteri PSDM"  data-prodi="Program Studi · 20XX" data-bidang="kemahasiswaan" data-photos=""></div>
+                    <div class="k-card" data-name="Nama Staff"         data-role="Staff PSDM"          data-prodi="Program Studi · 20XX" data-bidang="kemahasiswaan" data-photos=""></div>
+                    <!-- Tambahkan staff lain di sini dengan pola yang sama -->
+                  </div>
+                </div>
+              </div>
+
+              <!-- ADVOKESMA -->
+              <div class="kemen-item">
+                <div class="kemen-header">
+                  <div class="kemen-icon"><i class="fa-solid fa-scale-balanced"></i></div>
+                  <span class="kemen-name">Kementerian Advokesma</span>
+                  <span class="kemen-kepanjangan">Advokasi & Kesejahteraan Mahasiswa</span>
+                  <div class="kemen-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+                </div>
+                <div class="kemen-body">
+                  <div class="kabinet-grid">
+                    <div class="k-card" data-name="Nama Menteri"       data-role="Menteri Advokesma"       data-prodi="Program Studi · 20XX" data-bidang="kemahasiswaan" data-photos=""></div>
+                    <div class="k-card" data-name="Nama Wakil Menteri" data-role="Wakil Menteri Advokesma" data-prodi="Program Studi · 20XX" data-bidang="kemahasiswaan" data-photos=""></div>
+                    <div class="k-card" data-name="Nama Staff"         data-role="Staff Advokesma"         data-prodi="Program Studi · 20XX" data-bidang="kemahasiswaan" data-photos=""></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- PENGPROF -->
+              <div class="kemen-item">
+                <div class="kemen-header">
+                  <div class="kemen-icon"><i class="fa-solid fa-briefcase"></i></div>
+                  <span class="kemen-name">Kementerian Pengprof</span>
+                  <span class="kemen-kepanjangan">Pengembangan Profesi</span>
+                  <div class="kemen-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+                </div>
+                <div class="kemen-body">
+                  <div class="kabinet-grid">
+                    <div class="k-card" data-name="Nama Menteri"       data-role="Menteri Pengprof"       data-prodi="Program Studi · 20XX" data-bidang="kemahasiswaan" data-photos=""></div>
+                    <div class="k-card" data-name="Nama Wakil Menteri" data-role="Wakil Menteri Pengprof" data-prodi="Program Studi · 20XX" data-bidang="kemahasiswaan" data-photos=""></div>
+                    <div class="k-card" data-name="Nama Staff"         data-role="Staff Pengprof"         data-prodi="Program Studi · 20XX" data-bidang="kemahasiswaan" data-photos=""></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- RISPRES -->
+              <div class="kemen-item">
+                <div class="kemen-header">
+                  <div class="kemen-icon"><i class="fa-solid fa-flask"></i></div>
+                  <span class="kemen-name">Kementerian Rispres</span>
+                  <span class="kemen-kepanjangan">Riset & Prestasi</span>
+                  <div class="kemen-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+                </div>
+                <div class="kemen-body">
+                  <div class="kabinet-grid">
+                    <div class="k-card" data-name="Nama Menteri"       data-role="Menteri Rispres"       data-prodi="Program Studi · 20XX" data-bidang="kemahasiswaan" data-photos=""></div>
+                    <div class="k-card" data-name="Nama Wakil Menteri" data-role="Wakil Menteri Rispres" data-prodi="Program Studi · 20XX" data-bidang="kemahasiswaan" data-photos=""></div>
+                    <div class="k-card" data-name="Nama Staff"         data-role="Staff Rispres"         data-prodi="Program Studi · 20XX" data-bidang="kemahasiswaan" data-photos=""></div>
+                  </div>
+                </div>
+              </div>
+
+            </div><!-- end kemen-list -->
+          </div>
+        </div>
+
+        <!-- ════ BIDANG III: KEMENKOAN EKSTERNAL ════ -->
+        <div class="bidang-tab" data-bidang="eksternal">
+          <div class="bt-header">
+            <div class="bt-icon-wrap"><i class="fa-solid fa-globe"></i></div>
+            <div class="bt-info">
+              <span class="bt-label"></span>
+              <span class="bt-name">Kemenkoan Eksternal</span>
+              <span class="bt-count">3 Kementerian</span>
+            </div>
+            <div class="bt-arrow"><i class="fa-solid fa-chevron-down"></i></div>
+          </div>
+          <div class="bt-body">
+            <div class="kemen-list">
+
+              <!-- Menteri Eksterna; -->
+              <div class="kemen-item">
+                <div class="kemen-header">
+                  <div class="kemen-icon"><i class="fa-solid fa-crown"></i></div>
+                  <span class="kemen-name">Menteri Koordinator Eksternal</span>
+                  <span class="kemen-kepanjangan"></span>
+                  <div class="kemen-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+                </div>
+                <div class="kemen-body">
+                  <div class="kabinet-grid">
+                    <div class="k-card" data-name="Nama Menteri"       data-role="Menteri Koordinator Eksternal"        data-prodi="Program Studi · 20XX" data-bidang="Eksternal" data-photos=""></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- HUBLU -->
+              <div class="kemen-item">
+                <div class="kemen-header">
+                  <div class="kemen-icon"><i class="fa-solid fa-handshake"></i></div>
+                  <span class="kemen-name">Kementerian Hublu</span>
+                  <span class="kemen-kepanjangan">Hubungan Luar</span>
+                  <div class="kemen-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+                </div>
+                <div class="kemen-body">
+                  <div class="kabinet-grid">
+                    <div class="k-card" data-name="Nama Menteri"       data-role="Menteri Hublu"       data-prodi="Program Studi · 20XX" data-bidang="eksternal" data-photos=""></div>
+                    <div class="k-card" data-name="Nama Wakil Menteri" data-role="Wakil Menteri Hublu" data-prodi="Program Studi · 20XX" data-bidang="eksternal" data-photos=""></div>
+                    <div class="k-card" data-name="Nama Staff"         data-role="Staff Hublu"         data-prodi="Program Studi · 20XX" data-bidang="eksternal" data-photos=""></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- PORA -->
+              <div class="kemen-item">
+                <div class="kemen-header">
+                  <div class="kemen-icon"><i class="fa-solid fa-futbol"></i></div>
+                  <span class="kemen-name">Kementerian Pora</span>
+                  <span class="kemen-kepanjangan">Pemuda & Olahraga</span>
+                  <div class="kemen-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+                </div>
+                <div class="kemen-body">
+                  <div class="kabinet-grid">
+                    <div class="k-card" data-name="Nama Menteri"       data-role="Menteri Pora"       data-prodi="Program Studi · 20XX" data-bidang="eksternal" data-photos=""></div>
+                    <div class="k-card" data-name="Nama Wakil Menteri" data-role="Wakil Menteri Pora" data-prodi="Program Studi · 20XX" data-bidang="eksternal" data-photos=""></div>
+                    <div class="k-card" data-name="Nama Staff"         data-role="Staff Pora"         data-prodi="Program Studi · 20XX" data-bidang="eksternal" data-photos=""></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- EKRAF -->
+              <div class="kemen-item">
+                <div class="kemen-header">
+                  <div class="kemen-icon"><i class="fa-solid fa-palette"></i></div>
+                  <span class="kemen-name">Kementerian Ekraf</span>
+                  <span class="kemen-kepanjangan">Ekonomi Kreatif</span>
+                  <div class="kemen-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+                </div>
+                <div class="kemen-body">
+                  <div class="kabinet-grid">
+                    <div class="k-card" data-name="Nama Menteri"       data-role="Menteri Ekraf"       data-prodi="Program Studi · 20XX" data-bidang="eksternal" data-photos=""></div>
+                    <div class="k-card" data-name="Nama Wakil Menteri" data-role="Wakil Menteri Ekraf" data-prodi="Program Studi · 20XX" data-bidang="eksternal" data-photos=""></div>
+                    <div class="k-card" data-name="Nama Staff"         data-role="Staff Ekraf"         data-prodi="Program Studi · 20XX" data-bidang="eksternal" data-photos=""></div>
+                  </div>
+                </div>
+              </div>
+
+            </div><!-- end kemen-list -->
+          </div>
+        </div>
+
+        <!-- ════ BIDANG IV: KEMENKOAN PERGERAKAN ════ -->
+        <div class="bidang-tab" data-bidang="pergerakan">
+          <div class="bt-header">
+            <div class="bt-icon-wrap"><i class="fa-solid fa-rocket"></i></div>
+            <div class="bt-info">
+              <span class="bt-label"></span>
+              <span class="bt-name">Kemenkoan Pergerakan</span>
+              <span class="bt-count">4 Kementerian</span>
+            </div>
+            <div class="bt-arrow"><i class="fa-solid fa-chevron-down"></i></div>
+          </div>
+          <div class="bt-body">
+            <div class="kemen-list">
+
+              <!-- Menteri Pergerakan -->
+              <div class="kemen-item">
+                <div class="kemen-header">
+                  <div class="kemen-icon"><i class="fa-solid fa-crown"></i></div>
+                  <span class="kemen-name">Menteri Koordinator Pergerakan</span>
+                  <span class="kemen-kepanjangan"></span>
+                  <div class="kemen-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+                </div>
+                <div class="kemen-body">
+                  <div class="kabinet-grid">
+                    <div class="k-card" data-name="Nama Menteri"       data-role="Menteri Koordinator Pergerakan"        data-prodi="Program Studi · 20XX" data-bidang="Pergerakan" data-photos=""></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- SOSPOL -->
+              <div class="kemen-item">
+                <div class="kemen-header">
+                  <div class="kemen-icon"><i class="fa-solid fa-landmark"></i></div>
+                  <span class="kemen-name">Kementerian Sospol</span>
+                  <span class="kemen-kepanjangan">Sosial & Politik</span>
+                  <div class="kemen-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+                </div>
+                <div class="kemen-body">
+                  <div class="kabinet-grid">
+                    <div class="k-card" data-name="Nama Menteri"       data-role="Menteri Sospol"       data-prodi="Program Studi · 20XX" data-bidang="kemahasiswaan" data-photos=""></div>
+                    <div class="k-card" data-name="Nama Wakil Menteri" data-role="Wakil Menteri Sospol" data-prodi="Program Studi · 20XX" data-bidang="kemahasiswaan" data-photos=""></div>
+                    <div class="k-card" data-name="Nama Staff"         data-role="Staff Sospol"         data-prodi="Program Studi · 20XX" data-bidang="kemahasiswaan" data-photos=""></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- PPKG -->
+              <div class="kemen-item">
+                <div class="kemen-header">
+                  <div class="kemen-icon"><i class="fa-solid fa-venus-mars"></i></div>
+                  <span class="kemen-name">Kementerian PPKG</span>
+                  <span class="kemen-kepanjangan">Pemberdayaan Perempuan & Kesetaraan Gender</span>
+                  <div class="kemen-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+                </div>
+                <div class="kemen-body">
+                  <div class="kabinet-grid">
+                    <div class="k-card" data-name="Nama Menteri"       data-role="Menteri PPKG"       data-prodi="Program Studi · 20XX" data-bidang="kemahasiswaan" data-photos=""></div>
+                    <div class="k-card" data-name="Nama Wakil Menteri" data-role="Wakil Menteri PPKG" data-prodi="Program Studi · 20XX" data-bidang="kemahasiswaan" data-photos=""></div>
+                    <div class="k-card" data-name="Nama Staff"         data-role="Staff PPKG"         data-prodi="Program Studi · 20XX" data-bidang="kemahasiswaan" data-photos=""></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- PENGMASPAR -->
+              <div class="kemen-item">
+                <div class="kemen-header">
+                  <div class="kemen-icon"><i class="fa-solid fa-hands-holding-child"></i></div>
+                  <span class="kemen-name">Kementerian Pengmaspar</span>
+                  <span class="kemen-kepanjangan">Pengabdian Masyarakat & Pariwisata</span>
+                  <div class="kemen-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+                </div>
+                <div class="kemen-body">
+                  <div class="kabinet-grid">
+                    <div class="k-card" data-name="Nama Menteri"       data-role="Menteri Pengmaspar"       data-prodi="Program Studi · 20XX" data-bidang="kemahasiswaan" data-photos=""></div>
+                    <div class="k-card" data-name="Nama Wakil Menteri" data-role="Wakil Menteri Pengmaspar" data-prodi="Program Studi · 20XX" data-bidang="kemahasiswaan" data-photos=""></div>
+                    <div class="k-card" data-name="Nama Staff"         data-role="Staff Pengmaspar"         data-prodi="Program Studi · 20XX" data-bidang="kemahasiswaan" data-photos=""></div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- KEAGAMAAN -->
+              <div class="kemen-item">
+                <div class="kemen-header">
+                  <div class="kemen-icon"><i class="fa-solid fa-mosque"></i></div>
+                  <span class="kemen-name">Kementerian Keagamaan</span>
+                  <span class="kemen-kepanjangan">Kerohanian & Keagamaan</span>
+                  <div class="kemen-arrow"><i class="fa-solid fa-chevron-right"></i></div>
+                </div>
+                <div class="kemen-body">
+                  <div class="kabinet-grid">
+                    <div class="k-card" data-name="Nama Menteri"       data-role="Menteri Keagamaan"       data-prodi="Program Studi · 20XX" data-bidang="kemahasiswaan" data-photos=""></div>
+                    <div class="k-card" data-name="Nama Wakil Menteri" data-role="Wakil Menteri Keagamaan" data-prodi="Program Studi · 20XX" data-bidang="kemahasiswaan" data-photos=""></div>
+                    <div class="k-card" data-name="Nama Staff"         data-role="Staff Keagamaan"         data-prodi="Program Studi · 20XX" data-bidang="kemahasiswaan" data-photos=""></div>
+                  </div>
+                </div>
+              </div>
+
+            </div><!-- end kemen-list -->
+          </div>
+        </div>
+
+      </div><!-- end bidang-tabs -->
+    </div>
+  </section>
+
+      <!-- ░░ BERITA ░░ -->
+  <section id="berita" class="section section--gray">
+    <div class="container">
+      <div class="section-head">
+        <p class="section-eyebrow">Berita & Kegiatan</p>
+        <h2 class="section-title">Info <em>Terkini</em></h2>
+      </div>
+      <div class="berita-grid">
+        <article class="berita-card berita-card--featured">
+          <div class="bc-thumb bc-thumb--emoji">📢</div>
+          <div class="bc-body">
+            <span class="bc-tag">Pengumuman</span>
+            <h3>Pembukaan Pendaftaran Magang Mahasiswa Vokasi 2025</h3>
+            <p>Program magang kolaborasi BEM FV Unair bersama puluhan perusahaan mitra membuka pendaftaran batch kedua tahun ini.</p>
+            <div class="bc-meta">
+              <span><i class="fa-regular fa-calendar"></i> 10 Mei 2025</span>
+              <a href="#" class="bc-read">Baca Selengkapnya <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </article>
+        <article class="berita-card">
+          <div class="bc-thumb bc-thumb--emoji">🎉</div>
+          <div class="bc-body">
+            <span class="bc-tag bc-tag--green">Kegiatan</span>
+            <h3>Suksesnya Vokasi Expo 2025 di Kampus B Unair</h3>
+            <div class="bc-meta">
+              <span><i class="fa-regular fa-calendar"></i> 5 Mei 2025</span>
+              <a href="#" class="bc-read">Baca <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </article>
+        <article class="berita-card">
+          <div class="bc-thumb bc-thumb--emoji">🏅</div>
+          <div class="bc-body">
+            <span class="bc-tag bc-tag--blue">Prestasi</span>
+            <h3>Mahasiswa Vokasi Raih Juara 1 PKM Nasional 2025</h3>
+            <div class="bc-meta">
+              <span><i class="fa-regular fa-calendar"></i> 28 April 2025</span>
+              <a href="#" class="bc-read">Baca <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </article>
+        <article class="berita-card">
+          <div class="bc-thumb bc-thumb--emoji">🤝</div>
+          <div class="bc-body">
+            <span class="bc-tag bc-tag--purple">Kerjasama</span>
+            <h3>BEM FV Unair Tandatangani MoU dengan 5 Perusahaan Nasional</h3>
+            <div class="bc-meta">
+              <span><i class="fa-regular fa-calendar"></i> 20 April 2025</span>
+              <a href="#" class="bc-read">Baca <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ KONTAK ░░ -->
+  <section id="kontak" class="section section--dark">
+    <div class="container">
+      <div class="kontak-grid">
+        <div class="kontak-info">
+          <p class="section-eyebrow section-eyebrow--light">Hubungi Kami</p>
+          <h2 class="section-title section-title--light">Ada Aspirasi?<br><em>Sampaikan.</em></h2>
+          <p class="kontak-desc">Kami terbuka untuk segala masukan, kritik, dan kerja sama. Sampaikan aspirasi kamu dan tim kami akan merespons secepatnya.</p>
+          <div class="kontak-details">
+            <div class="kontak-item">
+              <div class="ki-icon"><i class="fa-solid fa-location-dot"></i></div>
+              <div>
+                <strong>Alamat</strong>
+                <span>Kampus B Unair, Jl. Dharmawangsa Dalam, Surabaya 60286</span>
+              </div>
+            </div>
+            <div class="kontak-item">
+              <div class="ki-icon"><i class="fa-solid fa-envelope"></i></div>
+              <div>
+                <strong>Email</strong>
+                <span>bem.fv@vokasi.unair.ac.id</span>
+              </div>
+            </div>
+            <div class="kontak-item">
+              <div class="ki-icon"><i class="fa-brands fa-instagram"></i></div>
+              <div>
+                <strong>Instagram</strong>
+                <span>@bemvokasi.unair</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Ganti mwvzzgaa dengan kode Formspree kamu -->
+        <form class="kontak-form" id="kontakForm">
+          <div class="form-group">
+            <label for="nama">Nama Lengkap</label>
+            <input type="text" id="nama" name="nama" placeholder="Masukkan nama kamu" required />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="email@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="pesan">Pesan / Aspirasi</label>
+            <textarea id="pesan" name="pesan" rows="5" placeholder="Tulis pesan atau aspirasimu di sini..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full" id="submitBtn">
+            <span>Kirim Pesan</span>
+            <i class="fa-solid fa-paper-plane"></i>
+          </button>
+          <div id="formStatus" style="display:none; margin-top:14px; padding:12px 16px; border-radius:8px; font-size:13px; text-align:center; font-weight:500;"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ░░ FOOTER ░░ -->
+  <footer id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-emblem">BEM <span>Fakultas Vokasi Universitas Airlangga</span></div>
+          <p>Badan Eksekutif Mahasiswa<br>Fakultas Vokasi<br>Universitas Airlangga</p>
+          <div class="footer-socials">
+            <a href="https://www.instagram.com/bemvokasi.unair?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="Twitter/X"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          </div>
+        </div>
+        <div class="footer-links-col">
+          <h4></h4>
+          <ul>
+            <li><a href="#hero"></a></li>
+            <li><a href="#tentang"></a></li>
+            <li><a href="#program"></a></li>
+            <li><a href="#kabinet"></a></li>
+            <li><a href="#berita"></a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h4></h4>
+          <ul>
+            <li><a href="#pimpinan"></a></li>
+            <li><a href="#Biro"></a></li>
+            <li><a href="#Kemahasiswaan"></a></li>
+            <li><a href="#Eksternal"></a></li>
+            <li><a href="#Pergerakan"></a></li>
+          </ul>
+        </div>
+        <div class="footer-links-col">
+          <h4></h4>
+          <ul>
+            <li><a href="https://www.unair.ac.id" target="_blank"></a></li>
+            <li><a href="https://vokasi.unair.ac.id" target="_blank"></a></li>
+            <li><a href="#"></a></li>
+            <li><a href="#kontak"></a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 BEM Fakultas Vokasi Universitas Airlangga</span>
+        <a href="https://bem.fv.unair.ac.id">bem.fv.unair.ac.id</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+</body>
+</html>
